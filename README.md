@@ -4,6 +4,12 @@
 
 Course project for *AI Expert System and Machine Learning*. A logistic regression classifier that predicts whether breast cancer recurs, covering the full workflow from data checks to overfitting analysis.
 
+**Tech stack:** Python, scikit-learn, pandas, NumPy, matplotlib, seaborn, Jupyter / Google Colab
+
+## Files
+- `breast_cancer_recurrence_logistic_regression.ipynb`: the full notebook (data checks, pipeline, evaluation, tuning, interpretation)
+- `requirements.txt`: Python packages needed to run it locally
+
 ## Dataset
 UCI Machine Learning Repository, Breast Cancer dataset: 286 patients, 9 categorical features, about 30% recurrence. The notebook loads the data from a public copy of the CSV file.
 
@@ -36,7 +42,7 @@ UCI Machine Learning Repository, Breast Cancer dataset: 286 patients, 9 categori
 Small dataset (only 58 test patients), coarse feature bands, class imbalance, 9 imputed values, a linear model, and no external validation. **This is a learning project, not a medical tool.**
 
 ## How to run
-Click the Colab badge above and choose **Runtime > Run all**. To run locally: `pip install numpy pandas matplotlib seaborn scikit-learn jupyter`, then open the notebook with Jupyter.
+Click the Colab badge above and choose **Runtime > Run all**. To run locally: `pip install -r requirements.txt`, then open the notebook with Jupyter.
 
 ## Reference
 UCI Machine Learning Repository, Breast Cancer dataset (Institute of Oncology, University Medical Centre Ljubljana).
